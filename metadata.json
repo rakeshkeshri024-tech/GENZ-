@@ -1,0 +1,6 @@
+{
+  "name": "GENZ",
+  "description": "The Voice of a New Generation - Ultimate Social and Civic Platform for Youth",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
